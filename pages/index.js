@@ -1948,7 +1948,7 @@ export default function RunwayAutomationApp() {
               </button>
             </div>
             <div className="text-end">
-              <p className="lead text-white-50 mb-0" style={{ maxWidth: '420px', fontSize: '1rem', lineHeight: '1.4' }}>
+              <p className="lead text-white-50 mb-0" style={{ maxWidth: '420px', fontSize: '.9rem', lineHeight: '1.4' }}>
                 A free web app for the Runway API and Image-to-Video. Batch generate up to 20 videos at once and upscale your favorite ones. Download videos in 4K as MP4 and JSON.
               </p>
             </div>
